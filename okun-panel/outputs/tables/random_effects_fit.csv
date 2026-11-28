@@ -1,0 +1,2 @@
+model,dependent,nobs,countries,observations_dropped,r_squared_overall,effect_variance,idiosyncratic_variance,effect_variance_share,theta_min,theta_max,covariance,t_degrees_of_freedom
+random_effects,delta_unemployment,648,27,0,0.32607625191801803,0.0,1.3597430034064766,0.0,0.0,0.0,country-clustered,26

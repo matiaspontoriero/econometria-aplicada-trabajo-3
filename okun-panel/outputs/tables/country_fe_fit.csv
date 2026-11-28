@@ -1,0 +1,2 @@
+model,dependent,nobs,countries,observations_dropped,r_squared_within,r_squared_including_country_effects,covariance,t_degrees_of_freedom
+country_fe,delta_unemployment,648,27,0,0.3484788476478017,0.36074634188800303,country-clustered,26
